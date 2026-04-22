@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a0033, #000000);
+  min-height: 100vh;
+  text-align: center;
+  color: #eee;
+}
+
+header {
+  padding: 30px;
+}
+
+header h1 {
+  color: #bb86fc;
+  font-size: 36px;
+  letter-spacing: 1px;
+}
+
+.busca {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+input {
+  padding: 12px;
+  width: 320px;
+  border-radius: 12px;
+  border: 1px solid #bb86fc;
+  outline: none;
+  background: #121212;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(187,134,252,0.3);
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7b2cff, #bb86fc);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(187,134,252,0.5);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(187,134,252,0.8);
+}
+
+#resultado {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: #121212;
+  padding: 25px;
+  border-radius: 15px;
+  width: 280px;
+  border: 1px solid #bb86fc;
+  box-shadow: 0 0 20px rgba(187,134,252,0.3);
+  animation: fade 0.3s ease-in-out;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #bb86fc;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #bb86fc;
+}
+
+.card p {
+  margin: 6px 0;
+  color: #ddd;
+}
